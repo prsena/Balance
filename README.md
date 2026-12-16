@@ -1,11 +1,22 @@
 # Balance
 
-A minimalist personal budgeting application designed
-to make financial planning simple, intuitive, and accessible.
+A minimalist personal budgeting application designed to make financial planning simple, intuitive, and accessible.
 
-Balance helps users track actual spending, manage monthly
-funds, and explore hypothetical financial scenarios without
-unnecessary complexity.
+Balance helps users track actual spending, manage monthly funds, and explore hypothetical financial scenarios without unnecessary complexity.
+
+## Preview
+
+### Budget Dashboard
+
+![Budget Dashboard](docs/screenshots/budget.png)
+
+### What-If Simulator
+
+![What-If Simulator](docs/screenshots/what-if.png)
+
+### Financial History
+
+![Financial History](docs/screenshots/history.png)
 
 ## Features
 
@@ -49,6 +60,7 @@ unnecessary complexity.
 - Lucide React
 - Recharts
 - Vitest
+- GitHub Actions
 
 ## Getting Started
 
@@ -56,25 +68,28 @@ unnecessary complexity.
 
 Clone the repository and install dependencies.
 
-    git clone https://github.com/prsena/Balance.git
-    cd Balance
-    npm install
+```bash
+git clone https://github.com/prsena/Balance.git
+cd Balance
+npm install
+```
 
 ### Development
 
 Start the development server.
 
-    npm run dev
+```bash
+npm run dev
+```
 
 ### Production Build
 
-Generate an optimized production build.
+Generate and preview the production build.
 
-    npm run build
-
-Preview the production build locally.
-
-    npm run preview
+```bash
+npm run build
+npm run preview
+```
 
 ## Testing
 
@@ -89,67 +104,63 @@ Balance includes 27 unit tests covering:
 
 Run the test suite:
 
-    npm test
+```bash
+npm test
+```
 
 Run tests in watch mode:
 
-    npm run test:watch
+```bash
+npm run test:watch
+```
 
 Run ESLint:
 
-    npm run lint
+```bash
+npm run lint
+```
 
 ## Project Structure
 
-    Balance/
-    ├── docs/
-    ├── public/
-    ├── src/
-    │   ├── assets/
-    │   ├── components/
-    │   ├── pages/
-    │   ├── types/
-    │   ├── utils/
-    │   │   └── __tests__/
-    │   ├── App.tsx
-    │   ├── App.css
-    │   ├── index.css
-    │   └── main.tsx
-    ├── package.json
-    └── README.md
-
-## Documentation
-
-- [Requirements](docs/REQUIREMENTS.md)
-- [UI/UX Design](docs/DESIGN.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Development Roadmap](docs/ROADMAP.md)
+```text
+Balance/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── docs/
+│   └── screenshots/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── types/
+│   ├── utils/
+│   │   └── __tests__/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.tsx
+├── package.json
+└── README.md
+```
 
 ## Privacy and Data Storage
 
-Balance does not require user authentication or connect
-to external financial institutions.
+Balance does not require user authentication or connect to external financial institutions.
 
-Budget records are stored locally in the browser.
-Clearing browser site data may remove saved records.
+Budget records are stored locally in the browser. Clearing browser site data may remove saved records.
 
-Users can export and import backups to preserve or
-transfer their financial data between devices.
+Users can export and import backups to preserve or transfer their financial data between devices.
 
-Backup files contain financial information in plain text
-and should be stored privately.
+Backup files contain financial information in plain text and should be stored privately.
 
-Hypothetical scenarios are temporary and do not modify
-actual budget records.
+Hypothetical scenarios are temporary and do not modify actual budget records.
 
 ## Considerations
 
-Projected balances depend on the financial information
-entered by the user.
+Projected balances depend on the financial information entered by the user.
 
-Months without recorded transactions assume no additional
-income or expenses. Automatically carried balances may
-include projected funds from earlier months.
+Months without recorded transactions assume no additional income or expenses. Automatically carried balances may include projected funds from earlier months.
 
 ## Author
 
