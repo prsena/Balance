@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 import Navbar from './components/Navbar'
 import DataControls from './components/DataControls'
@@ -17,11 +17,36 @@ import { createScenario } from './utils/scenario'
 import './App.css'
 
 /**
+ * Represents the available application pages
+ */
+type Tab = 'Budget' | 'What-if' | 'History'
+
+/**
+ * Retrieves the selected tab from the current URL
+ *
+ * @returns The active application tab
+ */
+function getActiveTab(): Tab {
+  const hash = window.location.hash.toLowerCase()
+
+  switch (hash) {
+    case '#what-if':
+      return 'What-if'
+
+    case '#history':
+      return 'History'
+
+    default:
+      return 'Budget'
+  }
+}
+
+/**
  * Manages application navigation, budgets, and hypothetical scenarios
  */
 function App() {
-  const [activeTab, setActiveTab] =
-    useState<'Budget' | 'What-if' | 'History'>('Budget')
+  // initialize the selected tab from the URL
+  const [activeTab, setActiveTab] = useState<Tab>(getActiveTab)
 
   // load saved budget records
   const [data, setData] = useState<BudgetData>(loadBudgetData)
@@ -32,6 +57,29 @@ function App() {
   const [scenario, setScenario] = useState<Scenario>(() =>
     createScenario(data.selectedMonth)
   )
+
+  // synchronize navigation with browser back and forward buttons
+  useEffect(() => {
+    function handleHashChange() {
+      setActiveTab(getActiveTab())
+    }
+
+    window.addEventListener('hashchange', handleHashChange)
+
+    return () => {
+      window.removeEventListener('hashchange', handleHashChange)
+    }
+  }, [])
+
+  /**
+   * Changes the active tab and updates the URL
+   *
+   * @param tab - Tab to navigate to
+   */
+  function navigateTo(tab: Tab) {
+    setActiveTab(tab)
+    window.location.hash = tab.toLowerCase()
+  }
 
   /**
    * Updates application data and saves it locally
@@ -68,7 +116,7 @@ function App() {
    */
   function openMonth(month: string) {
     changeMonth(month)
-    setActiveTab('Budget')
+    navigateTo('Budget')
   }
 
   /**
@@ -100,7 +148,7 @@ function App() {
 
     // reset temporary scenarios when replacing budget records
     setScenario(createScenario(importedData.selectedMonth))
-    setActiveTab('Budget')
+    navigateTo('Budget')
 
     return saved
   }
@@ -109,7 +157,7 @@ function App() {
     <>
       <Navbar
         activeTab={activeTab}
-        onTabChange={setActiveTab}
+        onTabChange={navigateTo}
       />
 
       <main className="page-container">
