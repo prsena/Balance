@@ -32,14 +32,12 @@
 }
 
 .logo-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 34px;
-  height: 34px;
-  background-color: var(--color-accent);
-  border-radius: var(--radius-sm);
+    display: block;
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    background-color: transparent;
+    flex-shrink: 0;
 }
 
 /* navigation tabs */

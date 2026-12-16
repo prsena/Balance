@@ -1,4 +1,3 @@
-import { Waves } from 'lucide-react'
 import './Navbar.css'
 
 // available navigation tabs
@@ -13,10 +12,7 @@ type Tab = (typeof tabs)[number]
  * Defines the properties required by the Navbar component
  */
 interface NavbarProps {
-  /** Currently selected tab */
   activeTab: Tab
-
-  /** Callback used to update the selected tab */
   onTabChange: (tab: Tab) => void
 }
 
@@ -24,20 +20,20 @@ interface NavbarProps {
  * Displays the application logo and navigation tabs
  *
  * @param props - Navigation properties
- * @param props.activeTab - Currently selected tab
- * @param props.onTabChange - Callback triggered when a tab is selected
  * @returns The navigation bar component
  */
 function Navbar({ activeTab, onTabChange }: NavbarProps) {
   return (
     <header className="navbar">
       <div className="navbar-container">
-
         {/* app logo */}
         <div className="navbar-logo">
-          <div className="logo-icon">
-            <Waves size={22} />
-          </div>
+          <img
+            src={`${import.meta.env.BASE_URL}balance.svg`}
+            alt=""
+            className="logo-icon"
+          />
+
           <span>balance.</span>
         </div>
 
@@ -53,7 +49,6 @@ function Navbar({ activeTab, onTabChange }: NavbarProps) {
             </button>
           ))}
         </nav>
-
       </div>
     </header>
   )

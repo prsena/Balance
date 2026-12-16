@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <!-- magnifying glass -->
+  <path
+    d="M41 41 L53 53"
+    stroke="#354D3C"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+
+  <circle
+    cx="27"
+    cy="27"
+    r="18"
+    fill="none"
+    stroke="#354D3C"
+    stroke-width="3"
+  />
+
+  <!-- calculator -->
+  <rect
+    x="19"
+    y="15"
+    width="16"
+    height="24"
+    rx="3"
+    fill="none"
+    stroke="#354D3C"
+    stroke-width="2.3"
+  />
+
+  <rect
+    x="22"
+    y="18"
+    width="10"
+    height="6"
+    rx="1"
+    fill="#A7B8A2"
+  />
+
+  <!-- calculator buttons -->
+  <g fill="#354D3C">
+    <circle cx="23" cy="28" r="1.15"/>
+    <circle cx="27" cy="28" r="1.15"/>
+    <circle cx="31" cy="28" r="1.15"/>
+    <circle cx="23" cy="33" r="1.15"/>
+    <circle cx="27" cy="33" r="1.15"/>
+    <circle cx="31" cy="33" r="1.15"/>
+  </g>
+</svg>
