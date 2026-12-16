@@ -8,7 +8,7 @@ import {
 } from '../utils/history'
 import { formatCurrency } from '../utils/currency'
 import './History.css'
-import CashFlowChart from '../components/CashflowChart'
+import CashflowChart from '../components/CashflowChart'
 
 /**
  * Defines the properties required by the history page
@@ -92,7 +92,7 @@ function History({
         />
       </div>
 
-      <CashFlowChart records={history} />
+      <CashflowChart records={history} />
 
       {/* monthly financial records */}
       <section className="history-card">

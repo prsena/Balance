@@ -9,7 +9,7 @@ import {
 } from "recharts";
 
 import { formatCurrency } from "../utils/currency";
-import "./CashFlowChart.css";
+import "./CashflowChart.css";
 
 /**
  * Represents the monthly financial values displayed in the chart
