@@ -1,0 +1,63 @@
+/* base card */
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  min-width: 0;
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+/* card typography */
+
+.summary-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.summary-amount {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.summary-description {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* primary card variant */
+
+.summary-card.primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.summary-card.primary .summary-title,
+.summary-card.primary .summary-description {
+  color: var(--color-accent);
+}
+
+/* accent card variant */
+
+.summary-card.accent {
+  background-color: var(--color-accent);
+}
+
+/* negative balance */
+
+.summary-amount.negative {
+  color: var(--color-danger);
+}
+
+.summary-card.primary .summary-amount.negative {
+  color: #ffc4b5;
+}
