@@ -1,0 +1,95 @@
+/* cash flow card */
+
+.cash-flow-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    min-width: 0;
+    padding: 24px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.cash-flow-card h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cash-flow-card p {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+/* responsive chart */
+
+.cash-flow-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.cash-flow-chart {
+    width: 100%;
+    min-width: 600px;
+    height: 280px;
+}
+
+/* custom chart legend */
+
+.cash-flow-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding-top: 4px;
+}
+
+.cash-flow-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+}
+
+.cash-flow-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    flex: 0 0 12px;
+    border-radius: 50%;
+}
+
+/* empty chart state */
+
+.cash-flow-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 200px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    text-align: center;
+}
+
+/* mobile layout */
+
+@media (max-width: 600px) {
+    .cash-flow-card {
+        padding: 16px;
+    }
+
+    .cash-flow-chart {
+        height: 240px;
+    }
+
+    .cash-flow-legend {
+        gap: 8px 16px;
+    }
+}

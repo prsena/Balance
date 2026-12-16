@@ -1,0 +1,79 @@
+/* starting funds card */
+
+.starting-funds {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.starting-funds h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.starting-funds label {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* currency input */
+
+.currency-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.currency-input span {
+  color: var(--color-text-muted);
+}
+
+.currency-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: var(--color-text);
+
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.currency-input:focus-within {
+  border-color: var(--color-primary);
+  outline: 1px solid var(--color-primary);
+}
+
+/* carry-over controls */
+
+.starting-funds-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.carry-over-button {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: var(--color-primary);
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

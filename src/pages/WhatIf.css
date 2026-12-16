@@ -1,0 +1,187 @@
+.what-if-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* page heading */
+
+.what-if-header h1 {
+    font-size: clamp(24px, 2.5vw, 32px);
+    font-weight: 650;
+    letter-spacing: -1px;
+}
+
+.what-if-header p {
+    margin-top: 8px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+/* scenario month range */
+
+.scenario-range {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.scenario-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+.scenario-field label {
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.scenario-field input {
+    width: 100%;
+    padding: 12px;
+
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+/* scenario summary */
+
+.scenario-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: clamp(12px, 1.5vw, 24px);
+}
+
+/* monthly adjustments card */
+
+.scenario-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 24px;
+    min-width: 0;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.scenario-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.scenario-card-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.scenario-description {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+}
+
+/* reset button */
+
+.scenario-reset {
+    padding: 8px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+
+    color: var(--color-primary);
+    background-color: var(--color-surface);
+    font-size: 13px;
+}
+
+.scenario-reset:hover {
+    background-color: var(--color-accent);
+}
+
+/* adjustments table */
+
+.scenario-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.scenario-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+
+.scenario-table th,
+.scenario-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--color-border);
+    text-align: right;
+    white-space: nowrap;
+}
+
+.scenario-table th {
+    color: var(--color-text-muted);
+    font-weight: 500;
+    background-color: var(--color-background);
+}
+
+.scenario-table th:first-child,
+.scenario-table td:first-child {
+    text-align: left;
+}
+
+.scenario-table td input {
+    width: 100%;
+    min-width: 90px;
+    max-width: 180px;
+
+    padding: 10px;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    text-align: right;
+}
+
+.scenario-table td input:focus {
+    outline: 1px solid var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* forecast values */
+
+.scenario-forecast {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.negative-forecast {
+    font-weight: 600;
+    color: var(--color-danger);
+}
+
+/* mobile layout */
+
+@media (max-width: 600px) {
+    .scenario-card {
+        padding: 16px;
+    }
+
+    .scenario-field {
+        min-width: 100%;
+        max-width: none;
+    }
+}

@@ -1,0 +1,143 @@
+/* breakdown card */
+
+.spending-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 24px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.spending-breakdown h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.breakdown-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* donut chart */
+
+.breakdown-chart {
+    position: relative;
+
+    width: 200px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+}
+
+/* center balance */
+
+.breakdown-center {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    pointer-events: none;
+}
+
+.breakdown-center span {
+    font-size: 12px;
+    color: var(--color-text-muted);
+}
+
+.breakdown-center strong {
+    max-width: 65%;
+    font-size: 20px;
+    font-weight: 650;
+    letter-spacing: -0.5px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+    color: var(--color-primary);
+    text-align: center;
+}
+
+.breakdown-center strong.negative {
+    color: var(--color-danger);
+}
+
+/* chart legend */
+
+.breakdown-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.breakdown-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.breakdown-indicator {
+    width: 11px;
+    height: 11px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    border-radius: 3px;
+}
+
+.breakdown-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.breakdown-details span {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.breakdown-details strong {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* projected shortfall */
+
+.breakdown-warning {
+    padding: 12px;
+    border-radius: var(--radius-sm);
+    background-color: #f8e8e4;
+    color: var(--color-danger);
+    font-size: 14px;
+}
+
+/* mobile layout */
+
+@media (max-width: 480px) {
+    .spending-breakdown {
+        padding: 16px;
+    }
+
+    .breakdown-content {
+        flex-direction: column;
+    }
+
+    .breakdown-legend {
+        width: 100%;
+    }
+
+    .breakdown-details {
+        flex: 1;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}

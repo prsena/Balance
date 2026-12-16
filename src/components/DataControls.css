@@ -1,0 +1,80 @@
+/* application footer */
+
+.data-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 32px;
+    padding: 20px 0;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.data-controls-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* local storage information */
+
+.data-privacy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+.data-privacy svg {
+    color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+/* backup actions */
+
+.data-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.data-actions button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 0;
+    border: none;
+    background-color: transparent;
+    color: var(--color-primary);
+    font-size: 13px;
+}
+
+.data-actions button:hover {
+    opacity: 0.7;
+}
+
+/* backup feedback */
+
+.data-message {
+    color: var(--color-primary);
+    font-size: 13px;
+}
+
+.data-message.error {
+    color: var(--color-danger);
+}
+
+/* mobile layout */
+
+@media (max-width: 600px) {
+    .data-controls-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
