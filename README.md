@@ -4,6 +4,8 @@ A minimalist personal budgeting application designed to make financial planning 
 
 Balance helps users track actual spending, manage monthly funds, and explore hypothetical financial scenarios without unnecessary complexity.
 
+[Live Demo](https://prsena.github.io/Balance/)
+
 ## Preview
 
 ### Budget Dashboard
